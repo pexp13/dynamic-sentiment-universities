@@ -1,0 +1,13 @@
+beautifulsoup4
+matplotlib
+nltk
+numpy
+pandas
+pymorphy3
+razdel
+requests
+scikit-learn
+scipy
+statsmodels
+torch
+transformers

@@ -1,0 +1,26 @@
+модель,способ,точность,macro-F1,Спирмен,−2…+2 точно,±1 балл
+rubert-tiny2-russian-sentiment,A метка,0.31,0.33,,,
+rubert-tiny2-russian-sentiment,Спирмен s без калибровки,,,0.67,,
+rubert-tiny2-russian-sentiment,"B пороги, 3 кл.",0.72,0.58,,,
+rubert-tiny2-russian-sentiment,"B пороги, 5 кл.",0.73,0.59,0.64,0.49,0.81
+rubert-tiny2-russian-sentiment,C лог. регрессия,0.67,0.57,0.63,0.47,0.78
+rubert-tiny-sentiment-balanced,A метка,0.4,0.4,,,
+rubert-tiny-sentiment-balanced,Спирмен s без калибровки,,,0.49,,
+rubert-tiny-sentiment-balanced,"B пороги, 3 кл.",0.63,0.51,,,
+rubert-tiny-sentiment-balanced,"B пороги, 5 кл.",0.63,0.51,0.46,0.42,0.71
+rubert-tiny-sentiment-balanced,C лог. регрессия,0.62,0.53,0.47,0.41,0.7
+rubert-base-cased-russian-sentiment,A метка,0.38,0.4,,,
+rubert-base-cased-russian-sentiment,Спирмен s без калибровки,,,0.72,,
+rubert-base-cased-russian-sentiment,"B пороги, 3 кл.",0.75,0.66,,,
+rubert-base-cased-russian-sentiment,"B пороги, 5 кл.",0.77,0.64,0.71,0.54,0.86
+rubert-base-cased-russian-sentiment,C лог. регрессия,0.75,0.67,0.68,0.52,0.85
+rubert-base-cased-sentiment,A метка,0.54,0.49,,,
+rubert-base-cased-sentiment,Спирмен s без калибровки,,,0.5,,
+rubert-base-cased-sentiment,"B пороги, 3 кл.",0.62,0.51,,,
+rubert-base-cased-sentiment,"B пороги, 5 кл.",0.63,0.5,0.51,0.42,0.71
+rubert-base-cased-sentiment,C лог. регрессия,0.58,0.51,0.52,0.44,0.67
+rubert-base-cased-sentiment-rurewiews,A метка,0.43,0.42,,,
+rubert-base-cased-sentiment-rurewiews,Спирмен s без калибровки,,,0.73,,
+rubert-base-cased-sentiment-rurewiews,"B пороги, 3 кл.",0.75,0.6,,,
+rubert-base-cased-sentiment-rurewiews,"B пороги, 5 кл.",0.75,0.61,0.71,0.54,0.84
+rubert-base-cased-sentiment-rurewiews,C лог. регрессия,0.72,0.62,0.71,0.53,0.81

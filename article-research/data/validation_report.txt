@@ -1,0 +1,66 @@
+Размечено полностью: 10 из 10 текстов
+
+Тон по ручной разметке: tabiturient/mixed 10, tabiturient/neg1 12, tabiturient/neg2 7, tabiturient/neu 13, tabiturient/pos1 10, tabiturient/pos2 17, vk/mixed 1, vk/neg1 1, vk/neu 1, vk/pos1 3
+
+rubert · все: n=64, точность 0.28, macro-F1 0.26, Спирмен со шкалой −2…+2 -0.01
+   человек \ модель    nega   neut   posi
+   negative                2     12      6
+   neutral                 2     10      2
+   positive                1     23      6
+
+rubert · tabiturient: n=59, точность 0.27, macro-F1 0.25, Спирмен со шкалой −2…+2 -0.03
+   человек \ модель    nega   neut   posi
+   negative                2     11      6
+   neutral                 2      9      2
+   positive                1     21      5
+
+rubert · vk: n=5, точность 0.40, macro-F1 0.30, Спирмен со шкалой −2…+2 0.67
+   человек \ модель    nega   neut   posi
+   negative                0      1      0
+   neutral                 0      1      0
+   positive                0      2      1
+
+nlpjs · все: n=64, точность 0.39, macro-F1 0.28, Спирмен со шкалой −2…+2 0.00
+   человек \ модель    nega   neut   posi
+   negative                6      1     13
+   neutral                 5      0      9
+   positive                9      2     19
+
+nlpjs · tabiturient: n=59, точность 0.39, macro-F1 0.28, Спирмен со шкалой −2…+2 0.02
+   человек \ модель    nega   neut   posi
+   negative                6      1     12
+   neutral                 4      0      9
+   positive                9      1     17
+
+nlpjs · vk: n=5, точность 0.40, macro-F1 0.22, Спирмен со шкалой −2…+2 -0.22
+   человек \ модель    nega   neut   posi
+   negative                0      0      1
+   neutral                 1      0      0
+   positive                0      1      2
+
+Границы v4: склеить с предыдущим 0%, разрезать 0% (из 75 сегм.)
+Темы: автоматическая тема верна в 100%
+
+Точность маркеров (1 − доля ложных):
+   я                1.00  (n=43)
+   вы               1.00  (n=36)
+   офиц_слова       1.00  (n=36)
+   мы               1.00  (n=22)
+   свои_слова       1.00  (n=19)
+   они              1.00  (n=18)
+   интенсификаторы  1.00  (n=8)
+   чужие_слова      1.00  (n=4)
+   советы           1.00  (n=4)
+   хеджи            1.00  (n=3)
+   личный_опыт      1.00  (n=1)
+
+Финал текста по статусам:
+   tabiturient · Выпускник этого вуза: ирония 1
+   tabiturient · Отчисленный: ирония 2
+   tabiturient · Студент этого вуза: ирония 3
+   vk · абитуриент: ирония 1
+   vk · без статуса: ирония 2
+   vk · студент: ирония 1
+
+ВК, жанр: отзыв 4
+ВК, статус верен: 2 из 2

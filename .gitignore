@@ -1,0 +1,10 @@
+.env
+*.env
+__pycache__/
+*.pyc
+data/raw/
+*.jsonl
+*.jsonl.gz
+*.csv.gz
+annotator_backup.json
+validation.json
